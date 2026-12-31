@@ -1,0 +1,34 @@
+
+budgets: [180, 240, 300]
+seeds: 30
+profile:
+  base_samples: 10
+  empirical_samples: [10, 20]
+  light_rate: 0.05
+  nominal_rate: 0.15
+  heavy_rate: 0.30
+  burst_ms: 200
+  sample_rng_stream: 381
+  heavy_rng_stream: 383
+  # JIT collection charged a measured 10-sample session, including warmup.
+  # Additional simulated draws are charged only for their inferred pass and stall time.
+dro:
+  radii: [0.05, 0.15, 0.30, 0.50]
+  bo_radii: [0.15, 0.30]
+  tail_mass: 0.10
+adaptive:
+  prior_strength: 4
+  contradiction_p: 0.05
+  minimum_labels: 2
+recommendation_p: 0.70
+bandit:
+  beta_prior: [1, 1]
+  confidence: 0.95
+safeopt:
+  smol_seed: [22, 2]
+  open_seed: [8, 0.50]
+  confidence_width: 2
+  safety_prior: 0.5
+  safety_variance: 0.25
+  safety_noise: 0.25
+ard_scales: [0.5, 1.0, 1.5, 2.0]

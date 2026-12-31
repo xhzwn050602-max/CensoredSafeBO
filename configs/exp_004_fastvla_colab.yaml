@@ -1,0 +1,13 @@
+# Experiment 004: FastVLA (OpenVLA-7B-OFT NF4 10Hz) on Google Colab GPU
+# Uses HuggingFace checkpoint ID by default instead of hardcoded local WSL paths.
+exp_id: exp_004_fastvla_colab
+task: fastvla_libero_gpu
+device: cuda
+
+mode: profile_rho            # selftest | profile_rho | collect_grid
+checkpoint: moojink/openvla-7b-oft-finetuned-libero-spatial
+fastvla_repo: null           # set path or export FASTVLA_REPO=/content/FastVLA
+tasks: [0, 1]
+states: [0]
+pair_time_limit: 240.0
+resume: true

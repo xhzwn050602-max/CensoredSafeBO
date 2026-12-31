@@ -1,0 +1,27 @@
+# Experiment 002: Frozen 128-Trace Real-Clock LIBERO BO Evaluation (CPU)
+# Uses vendored data/libero_pilot/latency_profiles.json + experiments/step6_2_online_libero/full_traces.jsonl
+exp_id: exp_002_libero_replay
+task: libero_replay_bo
+device: cpu
+seed: 0
+
+traces_path: experiments/step6_2_online_libero/full_traces.jsonl
+primary_method: Ours-Tobit
+methods:
+  - Ours-Tobit
+  - Ours-DualCensored
+  - MeanDelay-CBO
+  - EA-Probit-01
+  - EA-Clipped-Naive
+  - EA-Drop-Aborted
+  - ESBO-TR
+  - Unsafe-EI-BO
+  - Default-(4,10)
+  - Random
+
+profile_m: 10
+safety_noise: 0.35
+guard_metrics: 3
+recommendation_rule: observed_p70
+e2e_budget: 300.0
+seeds: 30

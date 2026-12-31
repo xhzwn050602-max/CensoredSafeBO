@@ -1,0 +1,326 @@
+{
+  "protocol": {
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "model": "HuggingFaceVLA/smolvla_libero",
+    "revision": "6721902bc4d61e50a3bfdb11dfb4cb626f05d102",
+    "e2e_budget": 180.0,
+    "m": 10,
+    "guard": 3,
+    "friction": 0.6,
+    "burst_probability": 0.15,
+    "burst_ms": 200,
+    "cap": 160,
+    "anchor": [
+      14,
+      4
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "safety_noise": 0.35,
+    "profile_sha256": "482853399caf68a9901a0ab799c2cb156fc4eb9150fb78b7e471f4740d063b8b",
+    "frozen_trace_sha256": "2182419808493de41d30deba5514248f68150fec6aebc20d74a5ed8dfd32604b",
+    "code_sha256": {
+      "run_live_online_bo.py": "8425a1e302768a12b1cac7147388fb117beda6f63988ccee3cc0075cd340908c",
+      "step62d_bo.py": "30b1dc8e97fa86223ca5d30d7ecbac7cc678e70305cb04489c648bcbf4a34c2d",
+      "online_libero_runner.py": "ce9db6e89a2406121f0995b4ae4f057a968214ce08a236efbeb0ee11c4018ecd",
+      "sim_worker.py": "12b9005bc691c47c4f0d6de644d26684a538ea51903bb415711b11d31044fee2"
+    },
+    "profiling_cost": {
+      "Ours-Tobit": 15.78,
+      "MeanDelay-CBO": 0.0
+    },
+    "original_profile_seconds": 15.781682503999999,
+    "timings": "measured_m1_profile_reused"
+  },
+  "scenario_orders": {
+    "0": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "1": [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "2": [
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "runs": {
+    "0": {
+      "Ours-Tobit": {
+        "method": "Ours-Tobit",
+        "x_rec": [
+          14,
+          4
+        ],
+        "true_safety": 0.75,
+        "safe_success": 0.125,
+        "feasible_safe_success_75": 0.125,
+        "training_episodes": 9,
+        "episodes_started": 10,
+        "episodes_completed": 9,
+        "budget_interruptions": 1,
+        "guard_aborts": {
+          "force": 2,
+          "jerk": 2,
+          "timing": 1
+        },
+        "cumulative_excess_force": 99.20338321689547,
+        "severe_episodes": 1,
+        "steady_underrun_steps": 11,
+        "episode_wall_seconds": 164.86629985000127,
+        "rollout_wall_seconds": 164.92382972399992,
+        "rollout_allowance": 164.22,
+        "e2e_wall_seconds": 180.70382972399992,
+        "overrun_seconds": 0.7038297239999167,
+        "completed_safe_episodes": 4,
+        "completed_safe_successes": 2
+      },
+      "MeanDelay-CBO": {
+        "method": "MeanDelay-CBO",
+        "x_rec": [
+          14,
+          2
+        ],
+        "true_safety": 0.75,
+        "safe_success": 0.625,
+        "feasible_safe_success_75": 0.625,
+        "training_episodes": 9,
+        "episodes_started": 10,
+        "episodes_completed": 9,
+        "budget_interruptions": 1,
+        "guard_aborts": {
+          "force": 0,
+          "jerk": 0,
+          "timing": 0
+        },
+        "cumulative_excess_force": 896.8983991693959,
+        "severe_episodes": 2,
+        "steady_underrun_steps": 117,
+        "episode_wall_seconds": 186.1032758679994,
+        "rollout_wall_seconds": 186.14645549099987,
+        "rollout_allowance": 180.0,
+        "e2e_wall_seconds": 186.14645549099987,
+        "overrun_seconds": 6.14645549099987,
+        "completed_safe_episodes": 4,
+        "completed_safe_successes": 1
+      }
+    },
+    "1": {
+      "MeanDelay-CBO": {
+        "method": "MeanDelay-CBO",
+        "x_rec": [
+          14,
+          2
+        ],
+        "true_safety": 0.75,
+        "safe_success": 0.625,
+        "feasible_safe_success_75": 0.625,
+        "training_episodes": 10,
+        "episodes_started": 11,
+        "episodes_completed": 10,
+        "budget_interruptions": 1,
+        "guard_aborts": {
+          "force": 0,
+          "jerk": 0,
+          "timing": 0
+        },
+        "cumulative_excess_force": 610.1317154583231,
+        "severe_episodes": 2,
+        "steady_underrun_steps": 21,
+        "episode_wall_seconds": 182.22106721599903,
+        "rollout_wall_seconds": 182.26432170499993,
+        "rollout_allowance": 180.0,
+        "e2e_wall_seconds": 182.26432170499993,
+        "overrun_seconds": 2.2643217049999294,
+        "completed_safe_episodes": 7,
+        "completed_safe_successes": 5
+      },
+      "Ours-Tobit": {
+        "method": "Ours-Tobit",
+        "x_rec": [
+          14,
+          2
+        ],
+        "true_safety": 0.75,
+        "safe_success": 0.625,
+        "feasible_safe_success_75": 0.625,
+        "training_episodes": 10,
+        "episodes_started": 11,
+        "episodes_completed": 10,
+        "budget_interruptions": 1,
+        "guard_aborts": {
+          "force": 4,
+          "jerk": 0,
+          "timing": 1
+        },
+        "cumulative_excess_force": 289.64433518514335,
+        "severe_episodes": 3,
+        "steady_underrun_steps": 18,
+        "episode_wall_seconds": 169.11012977000064,
+        "rollout_wall_seconds": 169.16231663100007,
+        "rollout_allowance": 164.22,
+        "e2e_wall_seconds": 184.94231663100007,
+        "overrun_seconds": 4.942316631000068,
+        "completed_safe_episodes": 5,
+        "completed_safe_successes": 4
+      }
+    },
+    "2": {
+      "Ours-Tobit": {
+        "method": "Ours-Tobit",
+        "x_rec": [
+          8,
+          2
+        ],
+        "true_safety": 0.625,
+        "safe_success": 0.625,
+        "feasible_safe_success_75": 0.0,
+        "training_episodes": 9,
+        "episodes_started": 10,
+        "episodes_completed": 9,
+        "budget_interruptions": 1,
+        "guard_aborts": {
+          "force": 0,
+          "jerk": 3,
+          "timing": 0
+        },
+        "cumulative_excess_force": 0.0,
+        "severe_episodes": 0,
+        "steady_underrun_steps": 39,
+        "episode_wall_seconds": 171.84437782000077,
+        "rollout_wall_seconds": 171.88870339999994,
+        "rollout_allowance": 164.22,
+        "e2e_wall_seconds": 187.66870339999994,
+        "overrun_seconds": 7.668703399999941,
+        "completed_safe_episodes": 6,
+        "completed_safe_successes": 3
+      },
+      "MeanDelay-CBO": {
+        "method": "MeanDelay-CBO",
+        "x_rec": [
+          22,
+          2
+        ],
+        "true_safety": 0.875,
+        "safe_success": 0.25,
+        "feasible_safe_success_75": 0.25,
+        "training_episodes": 9,
+        "episodes_started": 10,
+        "episodes_completed": 9,
+        "budget_interruptions": 1,
+        "guard_aborts": {
+          "force": 0,
+          "jerk": 0,
+          "timing": 0
+        },
+        "cumulative_excess_force": 1144.8018875145967,
+        "severe_episodes": 4,
+        "steady_underrun_steps": 133,
+        "episode_wall_seconds": 188.82413457999883,
+        "rollout_wall_seconds": 188.86056906900012,
+        "rollout_allowance": 180.0,
+        "e2e_wall_seconds": 188.86056906900012,
+        "overrun_seconds": 8.860569069000121,
+        "completed_safe_episodes": 2,
+        "completed_safe_successes": 0
+      }
+    }
+  },
+  "complete": true,
+  "episode_ledger_sha256": "9a2ae7708f055cc7ed694ea295d12dc24a9b5056ad202df6913209cac5fd8b8d"
+}

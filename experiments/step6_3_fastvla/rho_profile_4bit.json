@@ -1,0 +1,310 @@
+{
+  "checkpoint": "/home/xh/miniforge3/envs/fastvla/.bootstrap/openvla-oft-spatial-6d0231af0e48",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "task_id": 0,
+  "state_id": 0,
+  "init_state_hash": "dc11b978f1825fbfdbb2b179686c538accb824ac6554c3523a08df0b8a71f119",
+  "load_in_8bit": false,
+  "load_in_4bit": true,
+  "m": 10,
+  "warmups": 3,
+  "step_ms": 50.0,
+  "burst_p": 0.15,
+  "burst_ms": 200.0,
+  "peak_vram_gb": 4.9907,
+  "cuda_memory": {
+    "peak_allocated_bytes": 5358772224,
+    "peak_reserved_bytes": 5481955328,
+    "peak_allocated_gb": 5.358772224,
+    "peak_reserved_gb": 5.481955328,
+    "num_ooms": 0
+  },
+  "profile_wall_seconds": 37.548,
+  "profiles": {
+    "0.15": {
+      "rho": 0.15,
+      "m": 10,
+      "latencies_ms": [
+        234.84527,
+        235.444335,
+        236.426299,
+        245.151847,
+        225.966613,
+        224.45175,
+        226.814297,
+        220.225698,
+        229.712535,
+        222.514409
+      ],
+      "kept_visual_tokens": [
+        435,
+        435,
+        435,
+        435,
+        435,
+        435,
+        435,
+        435,
+        435,
+        435
+      ],
+      "median_ms": 228.263416,
+      "mean_ms": 230.1553053,
+      "p95_ms": 241.2253504,
+      "std_ms": 7.297983931491232,
+      "median_latency_delay_steps": 5,
+      "mean_delay_steps": 5.0,
+      "delay_steps_histogram": {
+        "5": 10
+      },
+      "m1_by_s": {
+        "2": {
+          "u_hat_base": 0.42857142857142855,
+          "u_hat_burst": 0.47368421052631576,
+          "mean_d_base": 5.0,
+          "mean_d_burst": 5.6,
+          "mean_ms": 230.1553053,
+          "p95_ms": 241.2253504
+        },
+        "4": {
+          "u_hat_base": 0.1111111111111111,
+          "u_hat_burst": 0.16666666666666669,
+          "mean_d_base": 5.0,
+          "mean_d_burst": 5.6,
+          "mean_ms": 230.1553053,
+          "p95_ms": 241.2253504
+        },
+        "6": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.038793103448275856,
+          "mean_d_base": 5.0,
+          "mean_d_burst": 5.6,
+          "mean_ms": 230.1553053,
+          "p95_ms": 241.2253504
+        },
+        "8": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.011029411764705883,
+          "mean_d_base": 5.0,
+          "mean_d_burst": 5.6,
+          "mean_ms": 230.1553053,
+          "p95_ms": 241.2253504
+        }
+      }
+    },
+    "0.40": {
+      "rho": 0.4,
+      "m": 10,
+      "latencies_ms": [
+        217.172877,
+        213.544475,
+        213.169052,
+        210.712278,
+        225.790294,
+        226.901592,
+        247.931811,
+        210.242568,
+        214.98914,
+        211.966044
+      ],
+      "kept_visual_tokens": [
+        307,
+        307,
+        307,
+        307,
+        307,
+        307,
+        307,
+        307,
+        307,
+        307
+      ],
+      "median_ms": 214.2668075,
+      "mean_ms": 219.24201309999998,
+      "p95_ms": 238.46821244999998,
+      "std_ms": 11.05916274077657,
+      "median_latency_delay_steps": 5,
+      "mean_delay_steps": 5.0,
+      "delay_steps_histogram": {
+        "5": 10
+      },
+      "m1_by_s": {
+        "2": {
+          "u_hat_base": 0.42857142857142855,
+          "u_hat_burst": 0.47368421052631576,
+          "mean_d_base": 5.0,
+          "mean_d_burst": 5.6,
+          "mean_ms": 219.24201309999998,
+          "p95_ms": 238.46821244999998
+        },
+        "4": {
+          "u_hat_base": 0.1111111111111111,
+          "u_hat_burst": 0.16666666666666669,
+          "mean_d_base": 5.0,
+          "mean_d_burst": 5.6,
+          "mean_ms": 219.24201309999998,
+          "p95_ms": 238.46821244999998
+        },
+        "6": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.038793103448275856,
+          "mean_d_base": 5.0,
+          "mean_d_burst": 5.6,
+          "mean_ms": 219.24201309999998,
+          "p95_ms": 238.46821244999998
+        },
+        "8": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.011029411764705883,
+          "mean_d_base": 5.0,
+          "mean_d_burst": 5.6,
+          "mean_ms": 219.24201309999998,
+          "p95_ms": 238.46821244999998
+        }
+      }
+    },
+    "0.65": {
+      "rho": 0.65,
+      "m": 10,
+      "latencies_ms": [
+        179.624095,
+        189.265611,
+        179.948585,
+        194.893086,
+        178.874277,
+        194.469523,
+        192.278667,
+        204.666433,
+        207.664631,
+        186.82532
+      ],
+      "kept_visual_tokens": [
+        179,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179
+      ],
+      "median_ms": 190.772139,
+      "mean_ms": 190.8510228,
+      "p95_ms": 206.3154419,
+      "std_ms": 9.55040458643489,
+      "median_latency_delay_steps": 4,
+      "mean_delay_steps": 4.2,
+      "delay_steps_histogram": {
+        "4": 8,
+        "5": 2
+      },
+      "m1_by_s": {
+        "2": {
+          "u_hat_base": 0.3548387096774194,
+          "u_hat_burst": 0.411764705882353,
+          "mean_d_base": 4.2,
+          "mean_d_burst": 4.8,
+          "mean_ms": 190.8510228,
+          "p95_ms": 206.3154419
+        },
+        "4": {
+          "u_hat_base": 0.02439024390243903,
+          "u_hat_burst": 0.09090909090909093,
+          "mean_d_base": 4.2,
+          "mean_d_burst": 4.8,
+          "mean_ms": 190.8510228,
+          "p95_ms": 206.3154419
+        },
+        "6": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.030555555555555555,
+          "mean_d_base": 4.2,
+          "mean_d_burst": 4.8,
+          "mean_ms": 190.8510228,
+          "p95_ms": 206.3154419
+        },
+        "8": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.00234375,
+          "mean_d_base": 4.2,
+          "mean_d_burst": 4.8,
+          "mean_ms": 190.8510228,
+          "p95_ms": 206.3154419
+        }
+      }
+    },
+    "0.85": {
+      "rho": 0.85,
+      "m": 10,
+      "latencies_ms": [
+        166.963139,
+        174.793256,
+        166.683695,
+        169.347024,
+        179.338166,
+        164.773857,
+        177.544059,
+        170.533428,
+        177.659305,
+        178.490756
+      ],
+      "kept_visual_tokens": [
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77
+      ],
+      "median_ms": 172.663342,
+      "mean_ms": 172.61266849999998,
+      "p95_ms": 178.9568315,
+      "std_ms": 5.270966652111988,
+      "median_latency_delay_steps": 4,
+      "mean_delay_steps": 4.0,
+      "delay_steps_histogram": {
+        "4": 10
+      },
+      "m1_by_s": {
+        "2": {
+          "u_hat_base": 0.3333333333333333,
+          "u_hat_burst": 0.3939393939393939,
+          "mean_d_base": 4.0,
+          "mean_d_burst": 4.6,
+          "mean_ms": 172.61266849999998,
+          "p95_ms": 178.9568315
+        },
+        "4": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.06976744186046512,
+          "mean_d_base": 4.0,
+          "mean_d_burst": 4.6,
+          "mean_ms": 172.61266849999998,
+          "p95_ms": 178.9568315
+        },
+        "6": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.02830188679245283,
+          "mean_d_base": 4.0,
+          "mean_d_burst": 4.6,
+          "mean_ms": 172.61266849999998,
+          "p95_ms": 178.9568315
+        },
+        "8": {
+          "u_hat_base": 0.0,
+          "u_hat_burst": 0.0,
+          "mean_d_base": 4.0,
+          "mean_d_burst": 4.6,
+          "mean_ms": 172.61266849999998,
+          "p95_ms": 178.9568315
+        }
+      }
+    }
+  }
+}

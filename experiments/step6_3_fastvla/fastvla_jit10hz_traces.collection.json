@@ -1,0 +1,15 @@
+{
+  "episodes": 64,
+  "first_pair_episode_wall_seconds": 283.0271984850024,
+  "pair_time_limit_s": 240.0,
+  "trace_sha256": "8185a13acdb1d346f9989de3dc3843409b8b1f19d01d2dd3f5af5a573edb02e5",
+  "protocol_sha256": "69d27f3216cf2d0bc7aa8192cee64d3d937720e0853e0cf9ce6783f1bff80ad3",
+  "cuda_ooms": 0,
+  "peak_reserved_bytes": 5519704064,
+  "init_state_hashes": {
+    "0/0": "dc11b978f1825fbfdbb2b179686c538accb824ac6554c3523a08df0b8a71f119",
+    "1/0": "dfb738158e8ec455fb9c66b30c05f9f8ea780793cc9fae4429cd86f6bb44d2f0",
+    "2/0": "ab13f2a51ff7082615a0d956cbd8b98a29abf0954d8033d36016676d43b7977e",
+    "3/0": "0b8533367d1c00a1746fad2f8d6f9e5d0ec79d53dc36fd3155248aa67781f244"
+  }
+}

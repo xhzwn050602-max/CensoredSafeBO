@@ -1,0 +1,40 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+.numba/
+
+# Logs, locks, and temporary scratch files
+*.log
+*.lock
+*.pid
+*.partial
+tmp*.json
+
+# Large model checkpoints & datasets
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.hdf5
+*.h5
+*.mp4
+checkpoints/
+
+# Large regenerable benchmark dumps (>40 MB; regenerate via eval scripts)
+experiments/step6_1_prototype/libero_step6_1_results.json
+experiments/step6_2_online_libero/step6_2_bo_results_v2.json
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

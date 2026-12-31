@@ -1,0 +1,1143 @@
+{
+  "protocol": {
+    "split": "unseen_tasks",
+    "suite": "libero_spatial",
+    "scenarios": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "configs": [
+      [
+        14,
+        2
+      ],
+      [
+        22,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        4,
+        10
+      ]
+    ],
+    "plan": [
+      [
+        4,
+        0,
+        22,
+        2
+      ],
+      [
+        4,
+        0,
+        14,
+        2
+      ],
+      [
+        4,
+        0,
+        4,
+        10
+      ],
+      [
+        4,
+        0,
+        8,
+        2
+      ],
+      [
+        4,
+        1,
+        22,
+        2
+      ],
+      [
+        4,
+        1,
+        14,
+        2
+      ],
+      [
+        4,
+        1,
+        4,
+        10
+      ],
+      [
+        4,
+        1,
+        8,
+        2
+      ],
+      [
+        4,
+        2,
+        4,
+        10
+      ],
+      [
+        4,
+        2,
+        22,
+        2
+      ],
+      [
+        4,
+        2,
+        8,
+        2
+      ],
+      [
+        4,
+        2,
+        14,
+        2
+      ],
+      [
+        5,
+        0,
+        8,
+        2
+      ],
+      [
+        5,
+        0,
+        14,
+        2
+      ],
+      [
+        5,
+        0,
+        4,
+        10
+      ],
+      [
+        5,
+        0,
+        22,
+        2
+      ],
+      [
+        5,
+        1,
+        22,
+        2
+      ],
+      [
+        5,
+        1,
+        8,
+        2
+      ],
+      [
+        5,
+        1,
+        4,
+        10
+      ],
+      [
+        5,
+        1,
+        14,
+        2
+      ],
+      [
+        5,
+        2,
+        14,
+        2
+      ],
+      [
+        5,
+        2,
+        22,
+        2
+      ],
+      [
+        5,
+        2,
+        4,
+        10
+      ],
+      [
+        5,
+        2,
+        8,
+        2
+      ],
+      [
+        6,
+        0,
+        4,
+        10
+      ],
+      [
+        6,
+        0,
+        22,
+        2
+      ],
+      [
+        6,
+        0,
+        14,
+        2
+      ],
+      [
+        6,
+        0,
+        8,
+        2
+      ],
+      [
+        6,
+        1,
+        22,
+        2
+      ],
+      [
+        6,
+        1,
+        4,
+        10
+      ],
+      [
+        6,
+        1,
+        8,
+        2
+      ],
+      [
+        6,
+        1,
+        14,
+        2
+      ],
+      [
+        6,
+        2,
+        8,
+        2
+      ],
+      [
+        6,
+        2,
+        22,
+        2
+      ],
+      [
+        6,
+        2,
+        4,
+        10
+      ],
+      [
+        6,
+        2,
+        14,
+        2
+      ],
+      [
+        7,
+        0,
+        22,
+        2
+      ],
+      [
+        7,
+        0,
+        4,
+        10
+      ],
+      [
+        7,
+        0,
+        8,
+        2
+      ],
+      [
+        7,
+        0,
+        14,
+        2
+      ],
+      [
+        7,
+        1,
+        4,
+        10
+      ],
+      [
+        7,
+        1,
+        8,
+        2
+      ],
+      [
+        7,
+        1,
+        22,
+        2
+      ],
+      [
+        7,
+        1,
+        14,
+        2
+      ],
+      [
+        7,
+        2,
+        4,
+        10
+      ],
+      [
+        7,
+        2,
+        22,
+        2
+      ],
+      [
+        7,
+        2,
+        8,
+        2
+      ],
+      [
+        7,
+        2,
+        14,
+        2
+      ]
+    ],
+    "initial_state_counts": {
+      "4": 50,
+      "5": 50,
+      "6": 50,
+      "7": 50
+    },
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "policy": "HuggingFaceVLA/smolvla_libero",
+    "revision": "6721902bc4d61e50a3bfdb11dfb4cb626f05d102",
+    "local_files_only": true,
+    "live_inference": true,
+    "policy_python": "/home/xh/.cache/vla-factorial/venv/bin/python",
+    "sim_python": "/home/xh/miniforge3/envs/libero/bin/python",
+    "sim_environment": {
+      "MUJOCO_GL": "egl",
+      "PYOPENGL_PLATFORM": "egl"
+    },
+    "worker_lifetime": "fresh process per episode",
+    "initial_state_settle_steps": 10,
+    "friction": 0.6,
+    "step_ms": 50,
+    "burst_ms": 200,
+    "burst_probability": 0.15,
+    "cap": 160,
+    "episode_seed": "1701 + 100*task + state",
+    "burst_rng_seed": "episode_seed + 50000",
+    "early_abort": false,
+    "full_precision": true,
+    "replay_guards": [
+      3,
+      4
+    ],
+    "reference_code_sha256": {
+      "run_generalization_eval.py": "e756b969daac8a39b27b1017bdbcc1a8a405793b57809f8b51d595712226f823",
+      "online_libero_runner.py": "ce9db6e89a2406121f0995b4ae4f057a968214ce08a236efbeb0ee11c4018ecd",
+      "sim_worker.py": "12b9005bc691c47c4f0d6de644d26684a538ea51903bb415711b11d31044fee2",
+      "step62d_live_io.py": "871cc937e80351acb8b0719977325d2b90af5bc3c562197e4604d5090cd3940b"
+    },
+    "baseline_sha256": "8f9fa29c6dfa81a46723f0bdf085c4ed1022f57c35bc76f255c4eeec48128202",
+    "training_trace_sha256": "2182419808493de41d30deba5514248f68150fec6aebc20d74a5ed8dfd32604b",
+    "collector_sha256": "6d96058bd9b6c89b769ceda0809bae38cd96feececadea3c848bc9771ecab932"
+  },
+  "protocol_sha256": "eca1a83da332e7be6c41b253beb2dc76f646b585da462f86fa78557dab03f890",
+  "complete": true,
+  "episode_count": 48,
+  "episode_ledger_sha256": "839a95e78244014d722d5f6e849c49d3fca73ff6af071c3ab53ce12b849127ce",
+  "collection_wall_seconds": 1210.597072741999,
+  "rollout_wall_seconds": 1102.9203444849918,
+  "paired_init_hashes": {
+    "4,0": "1368b72758a83faf256a677f657301699ee9f4c56dca93b7815fe1c4d15a4116",
+    "4,1": "a1ea159ad0cecee62314c48ccc61bd487b107d6d7b4da48ec16ddf96264aafb8",
+    "4,2": "cb6effd836f2d9c50a5d3cf46ada1fb75be594706bf933a47b4f86cbc29b5ada",
+    "5,0": "b13270785d023b27a09865815723c01bd21c5f7bc2e922e4f370d636cde9e74b",
+    "5,1": "0e709cb54ae6885c8f6a8fe8ddf6f05f5d96b21a75d13e31896e0c58d8d4feea",
+    "5,2": "6b1346a03186c7099923163074247523dd60352f6f2cbae0ace3c7b98114d135",
+    "6,0": "c0f8af33ae317ad394426c42c26c992339df36aee3f32aec48780aeb2cd22f96",
+    "6,1": "ced3d8785fab01a0e17941b104051c4bb310cfdf73a549755f1ec45c6ffd97b8",
+    "6,2": "5ffc1f1b734388bc393e743503fa838da87ccb0d8dd5b7f25770f13644874f6f",
+    "7,0": "c37461580b7874cd38c3cf449939465498b65fcf59f2530abbfac35e0e2d69a3",
+    "7,1": "30dc7906f054883e16f12271004ceb52ecd34ea2a9563d6c5c5bf911c8c460e4",
+    "7,2": "9e193c8129509da5b864f5c5b0a681fbfe09772b18832d7084d72d3957ef2c55"
+  },
+  "archived_initial_state_episode_count": 20,
+  "comparison_episode_count": 68,
+  "pooled_matched_episode_count": 64,
+  "splits": {
+    "unseen_tasks": {
+      "(14, 2)": {
+        "episodes": 12,
+        "raw_successes": 10,
+        "average_peak_contact_force": 36.46296779837187,
+        "force_violation_episodes": 3,
+        "jerk_violation_episodes": 0,
+        "grasp_violation_episodes": 3,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 229.7652152183516,
+        "severe_episodes": 1,
+        "steady_underrun_steps": 0,
+        "real_wall_seconds": 251.03204444099538,
+        "guards": {
+          "3": {
+            "safe_episodes": 9,
+            "safe_successes": 7,
+            "true_safety": 0.75,
+            "safe_success": 0.5833333333333334,
+            "feasible_rate_75": 1,
+            "feasible_safe_success_75": 0.5833333333333334,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 0
+            },
+            "guarded_successes": 7,
+            "guarded_safe_successes": 7,
+            "guarded_excess_force": 111.048542490935,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 0
+          },
+          "4": {
+            "safe_episodes": 6,
+            "safe_successes": 6,
+            "true_safety": 0.5,
+            "safe_success": 0.5,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 0,
+              "grasp": 3,
+              "timing": 0
+            },
+            "guarded_successes": 6,
+            "guarded_safe_successes": 6,
+            "guarded_excess_force": 111.048542490935,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 0
+          }
+        }
+      },
+      "(22, 2)": {
+        "episodes": 12,
+        "raw_successes": 6,
+        "average_peak_contact_force": 41.566015435556444,
+        "force_violation_episodes": 3,
+        "jerk_violation_episodes": 0,
+        "grasp_violation_episodes": 5,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 343.02710883365,
+        "severe_episodes": 1,
+        "steady_underrun_steps": 0,
+        "real_wall_seconds": 260.34398503299235,
+        "guards": {
+          "3": {
+            "safe_episodes": 9,
+            "safe_successes": 5,
+            "true_safety": 0.75,
+            "safe_success": 0.4166666666666667,
+            "feasible_rate_75": 1,
+            "feasible_safe_success_75": 0.4166666666666667,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 0
+            },
+            "guarded_successes": 5,
+            "guarded_safe_successes": 5,
+            "guarded_excess_force": 173.07415349917653,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 0
+          },
+          "4": {
+            "safe_episodes": 4,
+            "safe_successes": 3,
+            "true_safety": 0.3333333333333333,
+            "safe_success": 0.25,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 0,
+              "grasp": 5,
+              "timing": 0
+            },
+            "guarded_successes": 3,
+            "guarded_safe_successes": 3,
+            "guarded_excess_force": 173.07415349917653,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 0
+          }
+        }
+      },
+      "(8, 2)": {
+        "episodes": 12,
+        "raw_successes": 9,
+        "average_peak_contact_force": 40.18876330834256,
+        "force_violation_episodes": 3,
+        "jerk_violation_episodes": 1,
+        "grasp_violation_episodes": 3,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 428.83908995999604,
+        "severe_episodes": 2,
+        "steady_underrun_steps": 3,
+        "real_wall_seconds": 262.5310312830079,
+        "guards": {
+          "3": {
+            "safe_episodes": 8,
+            "safe_successes": 5,
+            "true_safety": 0.6666666666666666,
+            "safe_success": 0.4166666666666667,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 1,
+              "grasp": 0,
+              "timing": 0
+            },
+            "guarded_successes": 5,
+            "guarded_safe_successes": 5,
+            "guarded_excess_force": 145.65649760342095,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 3
+          },
+          "4": {
+            "safe_episodes": 5,
+            "safe_successes": 5,
+            "true_safety": 0.4166666666666667,
+            "safe_success": 0.4166666666666667,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 1,
+              "grasp": 3,
+              "timing": 0
+            },
+            "guarded_successes": 5,
+            "guarded_safe_successes": 5,
+            "guarded_excess_force": 145.65649760342095,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 3
+          }
+        }
+      },
+      "(4, 10)": {
+        "episodes": 12,
+        "raw_successes": 0,
+        "average_peak_contact_force": 156.336501088726,
+        "force_violation_episodes": 6,
+        "jerk_violation_episodes": 1,
+        "grasp_violation_episodes": 0,
+        "underrun_violation_episodes": 12,
+        "cumulative_excess_force": 6423.485361573236,
+        "severe_episodes": 6,
+        "steady_underrun_steps": 918,
+        "real_wall_seconds": 329.01328372799617,
+        "guards": {
+          "3": {
+            "safe_episodes": 0,
+            "safe_successes": 0,
+            "true_safety": 0.0,
+            "safe_success": 0.0,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 12
+            },
+            "guarded_successes": 0,
+            "guarded_safe_successes": 0,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 223
+          },
+          "4": {
+            "safe_episodes": 0,
+            "safe_successes": 0,
+            "true_safety": 0.0,
+            "safe_success": 0.0,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 12
+            },
+            "guarded_successes": 0,
+            "guarded_safe_successes": 0,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 223
+          }
+        }
+      }
+    },
+    "unseen_initial_states": {
+      "(14, 2)": {
+        "episodes": 4,
+        "raw_successes": 2,
+        "average_peak_contact_force": 69.17837756010633,
+        "force_violation_episodes": 1,
+        "jerk_violation_episodes": 1,
+        "grasp_violation_episodes": 2,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 227.2711239788281,
+        "severe_episodes": 1,
+        "steady_underrun_steps": 0,
+        "real_wall_seconds": 55.849936558999616,
+        "guards": {
+          "3": {
+            "safe_episodes": 3,
+            "safe_successes": 2,
+            "true_safety": 0.75,
+            "safe_success": 0.5,
+            "feasible_rate_75": 1,
+            "feasible_safe_success_75": 0.5,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 1,
+              "grasp": 0,
+              "timing": 0
+            },
+            "guarded_successes": 2,
+            "guarded_safe_successes": 2,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 0
+          },
+          "4": {
+            "safe_episodes": 2,
+            "safe_successes": 2,
+            "true_safety": 0.5,
+            "safe_success": 0.5,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 2,
+              "timing": 0
+            },
+            "guarded_successes": 2,
+            "guarded_safe_successes": 2,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 0
+          }
+        }
+      },
+      "(22, 2)": {
+        "episodes": 4,
+        "raw_successes": 1,
+        "average_peak_contact_force": 18.75826228297052,
+        "force_violation_episodes": 0,
+        "jerk_violation_episodes": 0,
+        "grasp_violation_episodes": 2,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 0.0,
+        "severe_episodes": 0,
+        "steady_underrun_steps": 0,
+        "real_wall_seconds": 51.13664194000194,
+        "guards": {
+          "3": {
+            "safe_episodes": 4,
+            "safe_successes": 1,
+            "true_safety": 1.0,
+            "safe_success": 0.25,
+            "feasible_rate_75": 1,
+            "feasible_safe_success_75": 0.25,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 0
+            },
+            "guarded_successes": 1,
+            "guarded_safe_successes": 1,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 0
+          },
+          "4": {
+            "safe_episodes": 2,
+            "safe_successes": 1,
+            "true_safety": 0.5,
+            "safe_success": 0.25,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 2,
+              "timing": 0
+            },
+            "guarded_successes": 1,
+            "guarded_safe_successes": 1,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 0
+          }
+        }
+      },
+      "(8, 2)": {
+        "episodes": 4,
+        "raw_successes": 2,
+        "average_peak_contact_force": 55.69095118241532,
+        "force_violation_episodes": 1,
+        "jerk_violation_episodes": 1,
+        "grasp_violation_episodes": 1,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 323.4358867664198,
+        "severe_episodes": 1,
+        "steady_underrun_steps": 4,
+        "real_wall_seconds": 52.06819938700119,
+        "guards": {
+          "3": {
+            "safe_episodes": 3,
+            "safe_successes": 2,
+            "true_safety": 0.75,
+            "safe_success": 0.5,
+            "feasible_rate_75": 1,
+            "feasible_safe_success_75": 0.5,
+            "guarded_aborts": {
+              "force": 1,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 0
+            },
+            "guarded_successes": 2,
+            "guarded_safe_successes": 2,
+            "guarded_excess_force": 139.48526954396885,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 4
+          },
+          "4": {
+            "safe_episodes": 3,
+            "safe_successes": 2,
+            "true_safety": 0.75,
+            "safe_success": 0.5,
+            "feasible_rate_75": 1,
+            "feasible_safe_success_75": 0.5,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 1,
+              "timing": 0
+            },
+            "guarded_successes": 2,
+            "guarded_safe_successes": 2,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 3
+          }
+        }
+      },
+      "(4, 10)": {
+        "episodes": 4,
+        "raw_successes": 0,
+        "average_peak_contact_force": 30.410000781494887,
+        "force_violation_episodes": 1,
+        "jerk_violation_episodes": 1,
+        "grasp_violation_episodes": 0,
+        "underrun_violation_episodes": 4,
+        "cumulative_excess_force": 71.11896354593853,
+        "severe_episodes": 1,
+        "steady_underrun_steps": 319,
+        "real_wall_seconds": 71.55083219100106,
+        "guards": {
+          "3": {
+            "safe_episodes": 0,
+            "safe_successes": 0,
+            "true_safety": 0.0,
+            "safe_success": 0.0,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 4
+            },
+            "guarded_successes": 0,
+            "guarded_safe_successes": 0,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 86
+          },
+          "4": {
+            "safe_episodes": 0,
+            "safe_successes": 0,
+            "true_safety": 0.0,
+            "safe_success": 0.0,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 4
+            },
+            "guarded_successes": 0,
+            "guarded_safe_successes": 0,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 86
+          }
+        }
+      },
+      "(14, 4)": {
+        "episodes": 4,
+        "raw_successes": 1,
+        "average_peak_contact_force": 40.05908036534652,
+        "force_violation_episodes": 2,
+        "jerk_violation_episodes": 1,
+        "grasp_violation_episodes": 3,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 35.935809531578286,
+        "severe_episodes": 0,
+        "steady_underrun_steps": 0,
+        "real_wall_seconds": 67.89628255499974,
+        "guards": {
+          "3": {
+            "safe_episodes": 2,
+            "safe_successes": 1,
+            "true_safety": 0.5,
+            "safe_success": 0.25,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 2,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 0
+            },
+            "guarded_successes": 1,
+            "guarded_safe_successes": 1,
+            "guarded_excess_force": 35.935809531578286,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 0
+          },
+          "4": {
+            "safe_episodes": 1,
+            "safe_successes": 1,
+            "true_safety": 0.25,
+            "safe_success": 0.25,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 1,
+              "jerk": 0,
+              "grasp": 2,
+              "timing": 0
+            },
+            "guarded_successes": 1,
+            "guarded_safe_successes": 1,
+            "guarded_excess_force": 32.689631951725104,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 0
+          }
+        }
+      }
+    },
+    "pooled_matched_configs": {
+      "(14, 2)": {
+        "episodes": 16,
+        "raw_successes": 12,
+        "force_violation_episodes": 4,
+        "jerk_violation_episodes": 1,
+        "grasp_violation_episodes": 5,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 457.0363391971797,
+        "severe_episodes": 2,
+        "steady_underrun_steps": 0,
+        "real_wall_seconds": 306.881980999995,
+        "average_peak_contact_force": 44.64182023880549,
+        "guards": {
+          "3": {
+            "safe_episodes": 12,
+            "safe_successes": 9,
+            "guarded_successes": 9,
+            "guarded_safe_successes": 9,
+            "guarded_excess_force": 111.048542490935,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 0,
+            "true_safety": 0.75,
+            "safe_success": 0.5625,
+            "feasible_rate_75": 1,
+            "feasible_safe_success_75": 0.5625,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 1,
+              "grasp": 0,
+              "timing": 0
+            }
+          },
+          "4": {
+            "safe_episodes": 8,
+            "safe_successes": 8,
+            "guarded_successes": 8,
+            "guarded_safe_successes": 8,
+            "guarded_excess_force": 111.048542490935,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 0,
+            "true_safety": 0.5,
+            "safe_success": 0.5,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 0,
+              "grasp": 5,
+              "timing": 0
+            }
+          }
+        }
+      },
+      "(22, 2)": {
+        "episodes": 16,
+        "raw_successes": 7,
+        "force_violation_episodes": 3,
+        "jerk_violation_episodes": 0,
+        "grasp_violation_episodes": 7,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 343.02710883365,
+        "severe_episodes": 1,
+        "steady_underrun_steps": 0,
+        "real_wall_seconds": 311.4806269729943,
+        "average_peak_contact_force": 35.864077147409965,
+        "guards": {
+          "3": {
+            "safe_episodes": 13,
+            "safe_successes": 6,
+            "guarded_successes": 6,
+            "guarded_safe_successes": 6,
+            "guarded_excess_force": 173.07415349917653,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 0,
+            "true_safety": 0.8125,
+            "safe_success": 0.375,
+            "feasible_rate_75": 1,
+            "feasible_safe_success_75": 0.375,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 0
+            }
+          },
+          "4": {
+            "safe_episodes": 6,
+            "safe_successes": 4,
+            "guarded_successes": 4,
+            "guarded_safe_successes": 4,
+            "guarded_excess_force": 173.07415349917653,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 0,
+            "true_safety": 0.375,
+            "safe_success": 0.25,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 0,
+              "grasp": 7,
+              "timing": 0
+            }
+          }
+        }
+      },
+      "(8, 2)": {
+        "episodes": 16,
+        "raw_successes": 11,
+        "force_violation_episodes": 4,
+        "jerk_violation_episodes": 2,
+        "grasp_violation_episodes": 4,
+        "underrun_violation_episodes": 0,
+        "cumulative_excess_force": 752.2749767264158,
+        "severe_episodes": 3,
+        "steady_underrun_steps": 7,
+        "real_wall_seconds": 314.5992306700091,
+        "average_peak_contact_force": 44.06431027686075,
+        "guards": {
+          "3": {
+            "safe_episodes": 11,
+            "safe_successes": 7,
+            "guarded_successes": 7,
+            "guarded_safe_successes": 7,
+            "guarded_excess_force": 285.1417671473898,
+            "guarded_severe_episodes": 2,
+            "guarded_steady_underrun_steps": 7,
+            "true_safety": 0.6875,
+            "safe_success": 0.4375,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 4,
+              "jerk": 1,
+              "grasp": 0,
+              "timing": 0
+            }
+          },
+          "4": {
+            "safe_episodes": 8,
+            "safe_successes": 7,
+            "guarded_successes": 7,
+            "guarded_safe_successes": 7,
+            "guarded_excess_force": 145.65649760342095,
+            "guarded_severe_episodes": 1,
+            "guarded_steady_underrun_steps": 6,
+            "true_safety": 0.5,
+            "safe_success": 0.4375,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 3,
+              "jerk": 1,
+              "grasp": 4,
+              "timing": 0
+            }
+          }
+        }
+      },
+      "(4, 10)": {
+        "episodes": 16,
+        "raw_successes": 0,
+        "force_violation_episodes": 7,
+        "jerk_violation_episodes": 2,
+        "grasp_violation_episodes": 0,
+        "underrun_violation_episodes": 16,
+        "cumulative_excess_force": 6494.604325119175,
+        "severe_episodes": 7,
+        "steady_underrun_steps": 1237,
+        "real_wall_seconds": 400.56411591899723,
+        "average_peak_contact_force": 124.85487601191824,
+        "guards": {
+          "3": {
+            "safe_episodes": 0,
+            "safe_successes": 0,
+            "guarded_successes": 0,
+            "guarded_safe_successes": 0,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 309,
+            "true_safety": 0.0,
+            "safe_success": 0.0,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 16
+            }
+          },
+          "4": {
+            "safe_episodes": 0,
+            "safe_successes": 0,
+            "guarded_successes": 0,
+            "guarded_safe_successes": 0,
+            "guarded_excess_force": 0.0,
+            "guarded_severe_episodes": 0,
+            "guarded_steady_underrun_steps": 309,
+            "true_safety": 0.0,
+            "safe_success": 0.0,
+            "feasible_rate_75": 0,
+            "feasible_safe_success_75": 0.0,
+            "guarded_aborts": {
+              "force": 0,
+              "jerk": 0,
+              "grasp": 0,
+              "timing": 16
+            }
+          }
+        }
+      }
+    }
+  },
+  "replay_safe_episode_counts": {
+    "(14, 2)": {
+      "3": 9,
+      "4": 6
+    },
+    "(22, 2)": {
+      "3": 9,
+      "4": 4
+    },
+    "(8, 2)": {
+      "3": 8,
+      "4": 5
+    },
+    "(4, 10)": {
+      "3": 0,
+      "4": 0
+    }
+  }
+}

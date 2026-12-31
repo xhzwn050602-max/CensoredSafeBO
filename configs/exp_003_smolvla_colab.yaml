@@ -1,0 +1,19 @@
+# Experiment 003: Guarded SmolVLA + LIBERO Online Rollouts on Google Colab GPU
+# Adapts Step 6.2 harness dynamically without mutating frozen SHA-256 scripts.
+exp_id: exp_003_smolvla_colab
+task: smolvla_libero_gpu
+device: cuda
+
+mode: smoke                  # smoke | collect
+model_id: HuggingFaceVLA/smolvla_libero
+revision: 6721902bc4d61e50a3bfdb11dfb4cb626f05d102
+local_files_only: false      # true on offline local machine; false on Colab
+strict_gpu_name: null        # null accepts any Colab GPU (T4/L4/A100) or local GPU
+sim_python: null             # null uses current Python (Colab); set path for isolated conda env
+
+tasks: [0]
+states: [0]
+early_abort: true
+configs:
+  - [4, 10]
+  - [14, 2]

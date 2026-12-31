@@ -1,0 +1,14 @@
+# Optional GPU dependencies for running SmolVLA / FastVLA + LIBERO on Google Colab.
+# Install after core requirements.txt when running GPU configs (exp_003 / exp_004):
+#   pip install -r requirements.txt -r requirements-colab-vla.txt
+#
+# Note: Google Colab already provides a CUDA-enabled PyTorch build. Pin torch only
+# if you need exact OpenVLA-OFT / bitsandbytes ABI alignment.
+huggingface_hub>=0.23.0
+accelerate>=0.25.0
+bitsandbytes>=0.43.1
+bddl==1.0.1
+mujoco>=2.3.2
+gym==0.25.2
+robosuite==1.4.1
+imageio[ffmpeg]>=2.31.0

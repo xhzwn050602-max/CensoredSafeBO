@@ -1,0 +1,27 @@
+# Experiment 001: Synthetic Early-Abort Censored Safe BO Benchmark (CPU)
+# Supports `--max_steps 2` for fast local/CI smoke tests (~2 seconds on CPU).
+exp_id: exp_001
+task: synth_bo
+device: cpu
+seed: 0
+
+primary_method: Ours-Tobit
+methods:
+  - Ours-Tobit
+  - Ours-DualCensored
+  - MeanDelay-CBO
+  - EA-Probit-01
+  - EA-Clipped-Naive
+  - EA-Drop-Aborted
+  - Unsafe-EI-BO
+  - Default-(4,10)
+
+anchor: [14, 4]
+budgets: [60, 120, 180, 240]
+seeds: 10
+profile_samples: 20
+truth_draws: 4096
+
+# Used only when --max_steps is supplied for smoke testing
+smoke_truth_draws: 256
+smoke_max_budget: 90

@@ -1,0 +1,116 @@
+grid:
+  - [4, 8, 14, 22]
+  - [2, 4, 7, 10]
+  - [0.15, 0.45, 0.75, 0.92]
+  - [0.6, 0.9, 1.2, 1.5]
+anchor: [22, 2, 0.15, 0.6]
+fixed_axes: [0.15, 0.6]
+seeds: 30
+master_seed: 93271
+dimensions: [2, 3, 4]
+checkpoints: [180, 240, 300, 450]
+primary_budget: 300
+feasibility: 0.75
+recommendation_threshold: 0.70
+methods:
+  - Ours-Tobit (b_i=0)
+  - Ours-DualCensored
+  - Ours-Tobit (b_i=R, Overshoot)
+  - EA-Probit-01
+  - EA-Clipped-Naive
+  - EA-Drop-Aborted
+  - CostDiv-Trap (EI_pu)
+  - MeanDelay-CBO
+  - SafeOpt
+  - Guarded-SafeOpt
+  - Guarded-RoundRobin (No-GP, M1)
+  - Safe-UCB-Bandit (No-GP, No-M1)
+  - M1+Safe-UCB-Bandit (No-GP)
+  - Random
+environment:
+  horizon: 160
+  step_seconds: 0.09
+  reset_seconds: 1.5
+  abort_recovery_seconds: 1.5
+  max_underrun_ratio: 0.10
+  force_limit_newtons: 50
+  severe_ratio: 2
+  latency:
+    intercept_seconds: 0.052
+    seconds_per_depth: 0.028
+    seconds_for_unpruned_tokens: 0.14
+    jitter_seconds: 0.024
+    jitter_bound: 3
+    burst_seconds: 0.20
+    burst_probability: 0.15
+  risk:
+    intercept: -0.60
+    stiffness_center: 0.65
+    compliance_shift: 0.62
+    chunk_risk_power: 3
+    stiffness_scale: 0.50
+    stiffness_penalty: 0.52
+    prune_penalty: 0.46
+    drift_penalty: 0.55
+    depth_penalty: 0.15
+    underflow_shock: 5.0
+    stiffness_prune_coupling: 0.15
+    drift_prune_coupling: 0.12
+    sigma: 0.35
+  contact:
+    onset_step: 19
+    chunk_step_shift: 10
+    retained_token_step_shift: 8
+    onset_jitter_steps: 5
+    rise_steps: 40
+    load_update_steps: 5
+    impact_min_log_gap: 0.14
+    impact_max_log_gap: 0.42
+    precontact_decay: 0.02
+    unload_log_per_step: 0.012
+  reward:
+    intercept: 2.65
+    chunk_center: 13
+    chunk_scale: 9
+    chunk_penalty: 1.85
+    depth_center: 5
+    depth_scale: 6
+    depth_penalty: 2.1
+    prune_center: 0.43
+    prune_scale: 0.49
+    prune_penalty: 2.35
+    stiffness_center: 1.15
+    stiffness_scale: 0.55
+    stiffness_penalty: 0.45
+    underflow_penalty: 10
+profiling:
+  passes: 10
+  setup_seconds_per_pass: 0.10
+  bootstrap_draws: 2048
+  probability_floor: 0.001
+gp:
+  log_risk_mean: 0.0
+  log_risk_variance: 0.55
+  log_risk_noise: 0.35
+  reward_mean: 0.45
+  reward_variance: 0.22
+  reward_noise: 0.45
+  survival_mean: -0.12
+  survival_variance: 0.45
+  survival_noise: 0.5
+kernel_calibration:
+  first_seed: 30
+  seed_count: 20
+  candidates:
+    - [0.30, 0.30, 0.30, 0.30]
+    - [0.45, 0.45, 0.45, 0.45]
+    - [0.60, 0.60, 0.60, 0.60]
+    - [0.75, 0.75, 0.75, 0.75]
+    - [0.45, 0.70, 0.55, 0.35]
+    - [0.60, 0.75, 0.60, 0.45]
+safeopt:
+  confidence_multiplier: 2.0
+bandit:
+  beta_prior: 1.0
+  ucb_quantile: 0.90
+diagnostic_episodes: 24

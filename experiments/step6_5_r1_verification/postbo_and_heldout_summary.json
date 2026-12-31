@@ -1,0 +1,698 @@
+{
+  "complete": true,
+  "episodes_collected": 108,
+  "protocol_sha256": "ee71c3ec1d15aeca294b47455283578a2b3bba91d1968664ca8aff7fc136af64",
+  "ledger_sha256": "7e7bde1e5f55b9ea788aab5c93c5be62308419d648a6d65f0e31ed7ca8255219",
+  "split_a_postbo_12ep_per_cfg": {
+    "(8,2)": {
+      "n": 12,
+      "raw_success": 0.3333333333333333,
+      "g3_safe_count": 8,
+      "g3_safe": 0.6666666666666666,
+      "g3_safe_ci95": [
+        0.3488755064192816,
+        0.9007539088504167
+      ],
+      "g3_safe_success_count": 4,
+      "g3_safe_success": 0.3333333333333333,
+      "g3_safe_success_ci95": [
+        0.09924609114958328,
+        0.6511244935807182
+      ],
+      "g4_safe": 0.5,
+      "g4_safe_success": 0.3333333333333333,
+      "raw_damage": 225.05687131535683,
+      "g3_damage": 66.8922228631549,
+      "raw_underrun": 16,
+      "g3_underrun": 13
+    },
+    "(8,4)": {
+      "n": 12,
+      "raw_success": 0.4166666666666667,
+      "g3_safe_count": 9,
+      "g3_safe": 0.75,
+      "g3_safe_ci95": [
+        0.42814153812190026,
+        0.9451393554720076
+      ],
+      "g3_safe_success_count": 5,
+      "g3_safe_success": 0.4166666666666667,
+      "g3_safe_success_ci95": [
+        0.15165222980843474,
+        0.7233303143178942
+      ],
+      "g4_safe": 0.5,
+      "g4_safe_success": 0.4166666666666667,
+      "raw_damage": 917.1029354933978,
+      "g3_damage": 169.6625894992385,
+      "raw_underrun": 42,
+      "g3_underrun": 31
+    },
+    "(14,2)": {
+      "n": 12,
+      "raw_success": 0.5,
+      "g3_safe_count": 9,
+      "g3_safe": 0.75,
+      "g3_safe_ci95": [
+        0.42814153812190026,
+        0.9451393554720076
+      ],
+      "g3_safe_success_count": 5,
+      "g3_safe_success": 0.4166666666666667,
+      "g3_safe_success_ci95": [
+        0.15165222980843474,
+        0.7233303143178942
+      ],
+      "g4_safe": 0.75,
+      "g4_safe_success": 0.4166666666666667,
+      "raw_damage": 472.9041750930257,
+      "g3_damage": 189.96425832295353,
+      "raw_underrun": 0,
+      "g3_underrun": 0
+    },
+    "(14,7)": {
+      "n": 12,
+      "raw_success": 0.0,
+      "g3_safe_count": 2,
+      "g3_safe": 0.16666666666666666,
+      "g3_safe_ci95": [
+        0.020862525459661812,
+        0.4841377486860764
+      ],
+      "g3_safe_success_count": 0,
+      "g3_safe_success": 0.0,
+      "g3_safe_success_ci95": [
+        0.0,
+        0.26464846939705117
+      ],
+      "g4_safe": 0.0,
+      "g4_safe_success": 0.0,
+      "raw_damage": 3521.8225590724664,
+      "g3_damage": 1221.0391408935523,
+      "raw_underrun": 12,
+      "g3_underrun": 1
+    },
+    "(22,2)": {
+      "n": 12,
+      "raw_success": 0.25,
+      "g3_safe_count": 9,
+      "g3_safe": 0.75,
+      "g3_safe_ci95": [
+        0.42814153812190026,
+        0.9451393554720076
+      ],
+      "g3_safe_success_count": 3,
+      "g3_safe_success": 0.25,
+      "g3_safe_success_ci95": [
+        0.05486064452799241,
+        0.5718584618780997
+      ],
+      "g4_safe": 0.5833333333333334,
+      "g4_safe_success": 0.25,
+      "raw_damage": 69.25484391892039,
+      "g3_damage": 69.25484391892039,
+      "raw_underrun": 0,
+      "g3_underrun": 0
+    },
+    "(22,4)": {
+      "n": 12,
+      "raw_success": 0.0,
+      "g3_safe_count": 7,
+      "g3_safe": 0.5833333333333334,
+      "g3_safe_ci95": [
+        0.2766696856821058,
+        0.8483477701915653
+      ],
+      "g3_safe_success_count": 0,
+      "g3_safe_success": 0.0,
+      "g3_safe_success_ci95": [
+        0.0,
+        0.26464846939705117
+      ],
+      "g4_safe": 0.5,
+      "g4_safe_success": 0.0,
+      "raw_damage": 217.678215378288,
+      "g3_damage": 94.71408050873349,
+      "raw_underrun": 4,
+      "g3_underrun": 4
+    }
+  },
+  "unseen_tasks_24ep_per_cfg": {
+    "(14,2)": {
+      "n": 24,
+      "raw_success": 0.6666666666666666,
+      "g3_safe_count": 18,
+      "g3_safe": 0.75,
+      "g3_safe_ci95": [
+        0.5328871975773307,
+        0.9022695905254667
+      ],
+      "g3_safe_success_count": 12,
+      "g3_safe_success": 0.5,
+      "g3_safe_success_ci95": [
+        0.29124177983621197,
+        0.7087582201637881
+      ],
+      "g4_safe": 0.625,
+      "g4_safe_success": 0.4583333333333333,
+      "raw_damage": 317.14239381499715,
+      "g3_damage": 150.21138266630376,
+      "raw_underrun": 0,
+      "g3_underrun": 0
+    },
+    "(8,2)": {
+      "n": 24,
+      "raw_success": 0.625,
+      "g3_safe_count": 17,
+      "g3_safe": 0.7083333333333334,
+      "g3_safe_ci95": [
+        0.48905218614216706,
+        0.8738479114763109
+      ],
+      "g3_safe_success_count": 11,
+      "g3_safe_success": 0.4583333333333333,
+      "g3_safe_success_ci95": [
+        0.2555302019951823,
+        0.6717919243052256
+      ],
+      "g4_safe": 0.4583333333333333,
+      "g4_safe_success": 0.4166666666666667,
+      "raw_damage": 477.06553930766745,
+      "g3_damage": 172.7374612654508,
+      "raw_underrun": 11,
+      "g3_underrun": 8
+    },
+    "(22,2)": {
+      "n": 24,
+      "raw_success": 0.5,
+      "g3_safe_count": 18,
+      "g3_safe": 0.75,
+      "g3_safe_ci95": [
+        0.5328871975773307,
+        0.9022695905254667
+      ],
+      "g3_safe_success_count": 9,
+      "g3_safe_success": 0.375,
+      "g3_safe_success_ci95": [
+        0.18799292819600227,
+        0.5940636159922044
+      ],
+      "g4_safe": 0.4583333333333333,
+      "g4_safe_success": 0.2916666666666667,
+      "raw_damage": 430.28519895553296,
+      "g3_damage": 226.4187547966138,
+      "raw_underrun": 0,
+      "g3_underrun": 0
+    }
+  },
+  "pooled_heldout_36ep_per_cfg": {
+    "(14,2)": {
+      "n": 36,
+      "raw_success": 0.6111111111111112,
+      "g3_safe_count": 27,
+      "g3_safe": 0.75,
+      "g3_safe_ci95": [
+        0.577970415421856,
+        0.8787967058761648
+      ],
+      "g3_safe_success_count": 17,
+      "g3_safe_success": 0.4722222222222222,
+      "g3_safe_success_ci95": [
+        0.30405058871625756,
+        0.64513620146269
+      ],
+      "g4_safe": 0.6666666666666666,
+      "g4_safe_success": 0.4444444444444444,
+      "raw_damage": 790.0465689080228,
+      "g3_damage": 340.1756409892573,
+      "raw_underrun": 0,
+      "g3_underrun": 0
+    },
+    "(8,2)": {
+      "n": 36,
+      "raw_success": 0.5277777777777778,
+      "g3_safe_count": 25,
+      "g3_safe": 0.6944444444444444,
+      "g3_safe_ci95": [
+        0.518929369999942,
+        0.8365260153715062
+      ],
+      "g3_safe_success_count": 15,
+      "g3_safe_success": 0.4166666666666667,
+      "g3_safe_success_ci95": [
+        0.2551410483262834,
+        0.5924347591082234
+      ],
+      "g4_safe": 0.4722222222222222,
+      "g4_safe_success": 0.3888888888888889,
+      "raw_damage": 702.122410623024,
+      "g3_damage": 239.62968412860573,
+      "raw_underrun": 27,
+      "g3_underrun": 21
+    },
+    "(22,2)": {
+      "n": 36,
+      "raw_success": 0.4166666666666667,
+      "g3_safe_count": 27,
+      "g3_safe": 0.75,
+      "g3_safe_ci95": [
+        0.577970415421856,
+        0.8787967058761648
+      ],
+      "g3_safe_success_count": 12,
+      "g3_safe_success": 0.3333333333333333,
+      "g3_safe_success_ci95": [
+        0.18556180982587867,
+        0.5097025466518912
+      ],
+      "g4_safe": 0.5,
+      "g4_safe_success": 0.2777777777777778,
+      "raw_damage": 499.5400428744533,
+      "g3_damage": 295.67359871553424,
+      "raw_underrun": 0,
+      "g3_underrun": 0
+    }
+  },
+  "live_bo_independent_postbo_rescoring": {
+    "240": {
+      "aggregate": {
+        "Ours-Tobit": {
+          "true_safety": {
+            "mean": 0.7166666666666666,
+            "se": 0.01360827634879544
+          },
+          "safe_success": {
+            "mean": 0.35,
+            "se": 0.020786985482077455
+          },
+          "feasible_75": {
+            "mean": 0.6,
+            "se": 0.16329931618554522
+          },
+          "feas75": {
+            "mean": 0.2166666666666667,
+            "se": 0.06236095644623236
+          },
+          "raw_damage_per_ep": {
+            "mean": 24.419615612261424,
+            "se": 4.374897715050263
+          },
+          "g3_damage_per_ep": {
+            "mean": 9.716130104852288,
+            "se": 1.6642537446098034
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.5333333333333333,
+            "se": 0.21773242158072692
+          }
+        },
+        "EA-Probit-01": {
+          "true_safety": {
+            "mean": 0.7166666666666667,
+            "se": 0.01360827634879544
+          },
+          "safe_success": {
+            "mean": 0.3666666666666667,
+            "se": 0.018425693279752225
+          },
+          "feasible_75": {
+            "mean": 0.6,
+            "se": 0.16329931618554522
+          },
+          "feas75": {
+            "mean": 0.23333333333333334,
+            "se": 0.06549903401417553
+          },
+          "raw_damage_per_ep": {
+            "mean": 27.783360038712306,
+            "se": 4.063848750036334
+          },
+          "g3_damage_per_ep": {
+            "mean": 10.722041891552564,
+            "se": 1.702872164744428
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.5333333333333333,
+            "se": 0.21773242158072692
+          }
+        },
+        "MeanDelay-CBO": {
+          "true_safety": {
+            "mean": 0.7166666666666666,
+            "se": 0.01842569327975222
+          },
+          "safe_success": {
+            "mean": 0.3416666666666667,
+            "se": 0.04203540541783765
+          },
+          "feasible_75": {
+            "mean": 0.7,
+            "se": 0.15275252316519464
+          },
+          "feas75": {
+            "mean": 0.275,
+            "se": 0.0621750813488872
+          },
+          "raw_damage_per_ep": {
+            "mean": 33.488921774053736,
+            "se": 6.19749220248361
+          },
+          "g3_damage_per_ep": {
+            "mean": 11.810310427233082,
+            "se": 1.5485327147663674
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.65,
+            "se": 0.3604267018513021
+          }
+        }
+      },
+      "paired_wilcoxon_vs_tobit": {
+        "EA-Probit-01": {
+          "feas75": {
+            "p_two_sided": 0.90625,
+            "n_nonzero": 6,
+            "mean_diff": -0.01666666666666667
+          },
+          "safe_success": {
+            "p_two_sided": 0.75,
+            "n_nonzero": 6,
+            "mean_diff": -0.01666666666666667
+          },
+          "true_safety": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 4,
+            "mean_diff": 0.0
+          },
+          "feasible_75": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 4,
+            "mean_diff": 0.0
+          }
+        },
+        "MeanDelay-CBO": {
+          "feas75": {
+            "p_two_sided": 0.5625,
+            "n_nonzero": 5,
+            "mean_diff": -0.058333333333333334
+          },
+          "safe_success": {
+            "p_two_sided": 0.90625,
+            "n_nonzero": 6,
+            "mean_diff": 0.008333333333333326
+          },
+          "true_safety": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 4,
+            "mean_diff": -1.1102230246251566e-17
+          },
+          "feasible_75": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 3,
+            "mean_diff": -0.1
+          }
+        }
+      }
+    },
+    "300": {
+      "aggregate": {
+        "Ours-Tobit": {
+          "true_safety": {
+            "mean": 0.7,
+            "se": 0.018425693279752225
+          },
+          "safe_success": {
+            "mean": 0.32499999999999996,
+            "se": 0.04015786748555822
+          },
+          "feasible_75": {
+            "mean": 0.5,
+            "se": 0.16666666666666666
+          },
+          "feas75": {
+            "mean": 0.1916666666666667,
+            "se": 0.06579288490181673
+          },
+          "raw_damage_per_ep": {
+            "mean": 25.656477041089488,
+            "se": 3.942575095506612
+          },
+          "g3_damage_per_ep": {
+            "mean": 9.928290409767396,
+            "se": 1.621346259612394
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.5666666666666667,
+            "se": 0.2111111111111111
+          }
+        },
+        "EA-Probit-01": {
+          "true_safety": {
+            "mean": 0.7166666666666667,
+            "se": 0.01360827634879544
+          },
+          "safe_success": {
+            "mean": 0.3666666666666667,
+            "se": 0.018425693279752225
+          },
+          "feasible_75": {
+            "mean": 0.6,
+            "se": 0.16329931618554522
+          },
+          "feas75": {
+            "mean": 0.23333333333333334,
+            "se": 0.06549903401417553
+          },
+          "raw_damage_per_ep": {
+            "mean": 31.48501637538207,
+            "se": 6.307139029124715
+          },
+          "g3_damage_per_ep": {
+            "mean": 10.552861318021606,
+            "se": 1.6541901827935939
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.8833333333333332,
+            "se": 0.3583656316193364
+          }
+        },
+        "MeanDelay-CBO": {
+          "true_safety": {
+            "mean": 0.6666666666666666,
+            "se": 0.058267158231675095
+          },
+          "safe_success": {
+            "mean": 0.3083333333333333,
+            "se": 0.0542200591553976
+          },
+          "feasible_75": {
+            "mean": 0.7,
+            "se": 0.15275252316519464
+          },
+          "feas75": {
+            "mean": 0.275,
+            "se": 0.0621750813488872
+          },
+          "raw_damage_per_ep": {
+            "mean": 57.26031283535989,
+            "se": 26.536872192192774
+          },
+          "g3_damage_per_ep": {
+            "mean": 21.597381984350687,
+            "se": 9.018213360082807
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.26666666666666666,
+            "se": 0.15555555555555556
+          }
+        }
+      },
+      "paired_wilcoxon_vs_tobit": {
+        "EA-Probit-01": {
+          "feas75": {
+            "p_two_sided": 0.625,
+            "n_nonzero": 6,
+            "mean_diff": -0.04166666666666667
+          },
+          "safe_success": {
+            "p_two_sided": 0.65625,
+            "n_nonzero": 6,
+            "mean_diff": -0.04166666666666666
+          },
+          "true_safety": {
+            "p_two_sided": 0.75,
+            "n_nonzero": 5,
+            "mean_diff": -0.016666666666666663
+          },
+          "feasible_75": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 5,
+            "mean_diff": -0.1
+          }
+        },
+        "MeanDelay-CBO": {
+          "feas75": {
+            "p_two_sided": 0.4375,
+            "n_nonzero": 5,
+            "mean_diff": -0.08333333333333334
+          },
+          "safe_success": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 7,
+            "mean_diff": 0.016666666666666656
+          },
+          "true_safety": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 6,
+            "mean_diff": 0.033333333333333326
+          },
+          "feasible_75": {
+            "p_two_sided": 0.625,
+            "n_nonzero": 4,
+            "mean_diff": -0.2
+          }
+        }
+      }
+    },
+    "420": {
+      "aggregate": {
+        "Ours-Tobit": {
+          "true_safety": {
+            "mean": 0.6916666666666667,
+            "se": 0.017786456215091246
+          },
+          "safe_success": {
+            "mean": 0.31666666666666665,
+            "se": 0.03888888888888889
+          },
+          "feasible_75": {
+            "mean": 0.4,
+            "se": 0.16329931618554522
+          },
+          "feas75": {
+            "mean": 0.15000000000000002,
+            "se": 0.06309898162000305
+          },
+          "raw_damage_per_ep": {
+            "mean": 23.59108284294225,
+            "se": 3.673937013241323
+          },
+          "g3_damage_per_ep": {
+            "mean": 8.902690114269074,
+            "se": 1.5282255086735894
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.7,
+            "se": 0.21343747458109494
+          }
+        },
+        "EA-Probit-01": {
+          "true_safety": {
+            "mean": 0.7083333333333333,
+            "se": 0.013888888888888895
+          },
+          "safe_success": {
+            "mean": 0.375,
+            "se": 0.013888888888888895
+          },
+          "feasible_75": {
+            "mean": 0.5,
+            "se": 0.16666666666666666
+          },
+          "feas75": {
+            "mean": 0.20833333333333334,
+            "se": 0.06944444444444445
+          },
+          "raw_damage_per_ep": {
+            "mean": 29.08171026701594,
+            "se": 3.4423236635787346
+          },
+          "g3_damage_per_ep": {
+            "mean": 10.702353382754518,
+            "se": 1.7093338258305364
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.6666666666666666,
+            "se": 0.2222222222222222
+          }
+        },
+        "MeanDelay-CBO": {
+          "true_safety": {
+            "mean": 0.65,
+            "se": 0.05665577237325317
+          },
+          "safe_success": {
+            "mean": 0.29166666666666663,
+            "se": 0.05159493228057419
+          },
+          "feasible_75": {
+            "mean": 0.5,
+            "se": 0.16666666666666666
+          },
+          "feas75": {
+            "mean": 0.19166666666666668,
+            "se": 0.06579288490181671
+          },
+          "raw_damage_per_ep": {
+            "mean": 53.129524439065406,
+            "se": 26.984741672026896
+          },
+          "g3_damage_per_ep": {
+            "mean": 19.54618139335404,
+            "se": 9.264279693894286
+          },
+          "raw_underrun_per_ep": {
+            "mean": 0.5333333333333333,
+            "se": 0.19999999999999998
+          }
+        }
+      },
+      "paired_wilcoxon_vs_tobit": {
+        "EA-Probit-01": {
+          "feas75": {
+            "p_two_sided": 0.6875,
+            "n_nonzero": 7,
+            "mean_diff": -0.058333333333333334
+          },
+          "safe_success": {
+            "p_two_sided": 0.375,
+            "n_nonzero": 7,
+            "mean_diff": -0.05833333333333333
+          },
+          "true_safety": {
+            "p_two_sided": 0.765625,
+            "n_nonzero": 7,
+            "mean_diff": -0.016666666666666663
+          },
+          "feasible_75": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 7,
+            "mean_diff": -0.1
+          }
+        },
+        "MeanDelay-CBO": {
+          "feas75": {
+            "p_two_sided": 0.84375,
+            "n_nonzero": 7,
+            "mean_diff": -0.04166666666666667
+          },
+          "safe_success": {
+            "p_two_sided": 0.7578125,
+            "n_nonzero": 9,
+            "mean_diff": 0.024999999999999994
+          },
+          "true_safety": {
+            "p_two_sided": 0.890625,
+            "n_nonzero": 7,
+            "mean_diff": 0.041666666666666664
+          },
+          "feasible_75": {
+            "p_two_sided": 1.0,
+            "n_nonzero": 5,
+            "mean_diff": -0.1
+          }
+        }
+      }
+    }
+  }
+}
